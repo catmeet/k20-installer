@@ -1,0 +1,10 @@
+private.xml
+payload.secret
+licenses.csv
+*.pfx
+*.p12
+*.snk
+payload.dat
+dist/
+bin/
+obj/
